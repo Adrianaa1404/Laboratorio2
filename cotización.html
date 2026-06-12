@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cotización</title>
+    <link rel="stylesheet" href="style6.css">
+</head>
+<body>
+    <h1>Cotización de Productos</h1>
+    <div class="menu">
+    <a class="boton" href="index.html">Inicio</a>
+    <a class="boton" href="informacion.html">Información General</a>
+    <a class="boton" href="galeria.html">Galería</a>
+    <a class="boton" href="contacto.html">Contáctenos</a>
+    <a class="boton" href="cotización.html">Cotización</a>
+    <a class="boton"principal.html">Página Principal</a>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Precio (Q)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Computadora</td>
+                <td>5000</td>
+            </tr>
+            <tr>
+                <td>Impresora</td>
+                <td>1500</td>
+            </tr>
+            <tr>
+                <td>Mouse</td>
+                <td>200</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="formulario">
+        <label for="producto">Seleccione producto:</label>
+        <select id="producto">
+            <option value="5000">Computadora</option>
+            <option value="1500">Impresora</option>
+            <option value="200">Mouse</option>
+        </select>
+
+        <label for="cantidad">Cantidad:</label>
+        <input type="number" id="cantidad" min="1" value="1">
+
+        <button onclick="calcular()">Calcular</button>
+    </div>
+
+    <div id="resultado"></div>
+
+    <script src="script2.js"></script>
+</body>
+</html>
